@@ -6,7 +6,8 @@
 - Repo: https://github.com/rismzz/u-anhtan7d123-the-office-one-liner-open-0f603e8f
 - Final commit SHA: f4a4444bca498572b0bb6ebf120dbfc8b65b94f1 (local HEAD = remote HEAD, verified via `git ls-remote`)
 - About: SET and verified — homepage https://make.fun/bounty/u-anhtan7d123-the-office-one-liner-open-0f603e8f, description set, topics makefun, ai-agents, bounties, growth
-- Bundle location: belum dibuat — agen utama yang bundle
+- Bundle: `transcripts.tar.gz` (17,009,332 bytes, sha256 `83be535559b069019974d1456ea823ea5708721913f6150aa71a6237ca8598f6`) — fresh kit, builder session 02a8495c + parent session 87f320fc + `--system-prompt ~/workspace/system/system_prompt.md`, `--prompt-origin scheduled`
+- Kit check (fresh kit, commit f4a4444): **13 passed, 1 failed, 5 skipped** — transcripts_run_record PASS, thinking_reproduces 41.3% PASS, thinking_revised PASS. FAIL hanya thinking_priced (0 usage rows; pola lama — **agen utama wajib re-bundle dengan `--muse-usage <file>`** dari muse.db untuk agent 02a8495c + eed38e40, lalu re-check sebelum submit). Bundle ini prep only, JANGAN disubmit apa adanya.
 - No blocker. No submit attempted (builder never submits).
 
 ## The line (126 characters)
